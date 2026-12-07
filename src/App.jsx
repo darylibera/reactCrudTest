@@ -31,7 +31,7 @@ function App() {
 
   const getData = async () => {
     try {
-      let apiResponse = await axios.get("http://localhost:3000/books");
+      let apiResponse = await axios.get("https://reactcrudtestdb.onrender.com/books");
       if (apiResponse.status === 200) {
         setData(apiResponse.data);
       } else {
@@ -53,7 +53,7 @@ function App() {
     newData.description==="") {
         alert("fill all  fields")
       }else{
-        let apiResponse = await axios.post("http://localhost:3000/books",newData)
+        let apiResponse = await axios.post("https://reactcrudtestdb.onrender.com/books/",newData)
         if (apiResponse.status===201) {
           alert("added successfully")
           getData()
