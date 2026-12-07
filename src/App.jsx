@@ -71,7 +71,7 @@ function App() {
 
     const addEdit =async(id)=>{
     try {
-    let apiResponse = await axios.put(`http://localhost:3000/books/${id}`)
+    let apiResponse = await axios.put(`https://reactcrudtestdb.onrender.com/books/${id}`)
     if (apiResponse.status===200) {
       alert("added")
       getData()
@@ -87,7 +87,7 @@ function App() {
 
   const onEditClick =async(id)=>{
     try {
-    let apiResponse = await axios.get(`http://localhost:3000/books/${id}`)
+    let apiResponse = await axios.get(`https://reactcrudtestdb.onrender.com/books/${id}`)
     if (apiResponse.status===200) {
       setNewData(apiResponse.data)
     }else{
@@ -102,7 +102,7 @@ function App() {
 
   const onDeleteClick =async(id)=>{
     try {
-    let apiResponse = await axios.delete(`http://localhost:3000/books/${id}`)
+    let apiResponse = await axios.delete(`https://reactcrudtestdb.onrender.com/books/${id}`)
     if (apiResponse.status===200) {
       getData()
     }else{
